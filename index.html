@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VELOX Speedcubes — Engineered for the last tenth</title>
+    <meta name="description" content="VELOX makes magnetic, tunable 3x3 speedcubes engineered for sub-10 solves." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="glow" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="logo" href="#top" aria-label="VELOX home">
+        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><g fill="#ff5a1f"><rect x="4" y="4" width="11" height="11" rx="2.5"/><rect x="17" y="17" width="11" height="11" rx="2.5"/></g><g fill="currentColor"><rect x="17" y="4" width="11" height="11" rx="2.5"/><rect x="4" y="17" width="11" height="11" rx="2.5"/></g></svg>
+        VELOX
+      </a>
+      <nav>
+        <a href="#engineering">Engineering</a>
+        <a href="#specs">Specs</a>
+        <a href="#lineup">Lineup</a>
+      </nav>
+      <a class="btn btn-sm" href="#lineup">Shop</a>
+    </header>
+
+    <main id="top">
+      <!-- data-cube="x,y,scale": where the cube sits while this section is on screen -->
+      <section class="hero" data-cube="0.48,0,1">
+        <div class="hero-copy">
+          <p class="eyebrow stagger">VELOX Speedcubes · V3 Pro out now</p>
+          <h1 class="stagger">Engineered for the last <em>tenth</em> of a second.</h1>
+          <p class="lede stagger">Magnetic, tunable 3×3 speedcubes built for sub-10 solves. Watch this one solve itself, then grab it and turn a layer.</p>
+          <div class="cta-row stagger">
+            <a class="btn" href="#lineup">Shop the V3 Pro · $42</a>
+            <a class="btn btn-ghost" href="#engineering">See how it's built</a>
+          </div>
+          <ul class="hint stagger">
+            <li><kbd>Click</kbd> a face to twist it</li>
+            <li><kbd>Drag</kbd> a sticker to turn a layer</li>
+            <li><kbd>Drag</kbd> beside the cube to spin it</li>
+          </ul>
+        </div>
+
+        <div class="hud" data-phase="idle" aria-live="polite">
+          <div class="hud-top"><span class="dot"></span><span id="hud-status">Ready</span></div>
+          <div class="hud-time"><span id="hud-time">0.00</span><small>s</small></div>
+          <div class="hud-moves" id="hud-moves">&nbsp;</div>
+        </div>
+
+        <a class="scroll-cue" href="#engineering" aria-label="Scroll down"><span></span></a>
+      </section>
+
+      <section id="engineering" class="split split-right" data-cube="-0.56,0,0.78">
+        <div class="panel">
+          <p class="eyebrow reveal">01 — Engineering</p>
+          <h2 class="reveal">Every turn lands. Even the sloppy ones.</h2>
+          <div class="features">
+            <article class="reveal">
+              <h3>Halo Mag core</h3>
+              <p>48 graded N52 magnets pull each layer into place with the same crisp snap, turn after turn.</p>
+            </article>
+            <article class="reveal">
+              <h3>Forgiving corner-cutting</h3>
+              <p>50° forward and 28° reverse. Turns that start early or land off-angle still go through.</p>
+            </article>
+            <article class="reveal">
+              <h3>18 feels, one tool</h3>
+              <p>Six tension steps × three magnet strengths. Dial it in from the outside, no disassembly.</p>
+            </article>
+            <article class="reveal">
+              <h3>Frosted UV finish</h3>
+              <p>Stickerless, matte and fingerprint-resistant. Nothing to peel, nothing to replace.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="specs" class="split split-left" data-cube="0.56,0.05,0.86">
+        <div class="panel">
+          <p class="eyebrow reveal">02 — Precision</p>
+          <h2 class="reveal">Built to tolerances you can feel.</h2>
+          <dl class="specs">
+            <div class="reveal"><dt>55.5<span>mm</span></dt><dd>Competition size, sized for one-hand too</dd></div>
+            <div class="reveal"><dt>66<span>g</span></dt><dd>Light enough for finger tricks, heavy enough for control</dd></div>
+            <div class="reveal"><dt>0.02<span>mm</span></dt><dd>Moulding tolerance on every piece</dd></div>
+            <div class="reveal"><dt>48<span>h</span></dt><dd>From order to dispatch, factory-lubed and tuned</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="lineup" class="split split-right" data-cube="-0.56,-0.05,0.76">
+        <div class="panel">
+          <p class="eyebrow reveal">03 — Lineup</p>
+          <h2 class="reveal">Pick your pace.</h2>
+          <div class="cards">
+            <article class="card reveal">
+              <div class="card-head"><h3>VELOX Lite</h3><span class="price">$14</span></div>
+              <p>Your first fast cube. Light magnets, smooth out of the box, tough enough for a backpack.</p>
+              <a class="link" href="#buy">Add to cart →</a>
+            </article>
+            <article class="card card-featured reveal">
+              <span class="badge">Flagship</span>
+              <div class="card-head"><h3>VELOX V3 Pro</h3><span class="price">$42</span></div>
+              <p>Halo Mag core, 18-setting tuning, frosted UV finish. The cube on this page.</p>
+              <a class="btn btn-sm" href="#buy">Add to cart</a>
+            </article>
+            <article class="card reveal">
+              <div class="card-head"><h3>VELOX X Elite</h3><span class="price">$69</span></div>
+              <p>Maglev springs, core-positioning magnets and a hard carry case for competition days.</p>
+              <a class="link" href="#buy">Add to cart →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="split split-left" data-cube="0.56,0,0.82">
+        <div class="panel">
+          <p class="eyebrow reveal">04 — Competition ready</p>
+          <h2 class="reveal">Take it to the comp table.</h2>
+          <ul class="perks">
+            <li class="reveal"><strong>WCA legal</strong><span>Size, colours and finish meet official competition rules.</span></li>
+            <li class="reveal"><strong>2-year warranty</strong><span>Pop, crack or lose a magnet and we replace the piece.</span></li>
+            <li class="reveal"><strong>30-day returns</strong><span>Doesn't suit your style? Send it back for a full refund.</span></li>
+            <li class="reveal"><strong>Free shipping over $40</strong><span>Tuning tool and spare springs in every box.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="buy" class="finale" data-cube="0,0.46,0.5">
+        <div class="finale-copy">
+          <h2 class="reveal">Your next PB is one cube away.</h2>
+          <p class="lede reveal">Order the V3 Pro today and it ships within 48 hours, tuned and ready to race.</p>
+          <div class="cta-row reveal">
+            <a class="btn" href="#buy">Buy VELOX V3 Pro · $42</a>
+            <a class="btn btn-ghost" href="#lineup">Compare models</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> VELOX Speedcubes</span>
+      <span>Turn faster.</span>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
